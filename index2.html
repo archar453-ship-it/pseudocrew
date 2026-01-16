@@ -4,24 +4,10 @@
   <title>Accident Blackspot Predictor</title>
 
   <style>
-    body {
-      font-family: Arial, sans-serif;
-      margin: 0;
-    }
+    body { font-family: Arial, sans-serif; margin: 0; }
+    h2 { padding: 10px; margin: 0; background: #222; color: white; }
+    #map { height: 85vh; width: 100%; }
 
-    h2 {
-      padding: 10px;
-      margin: 0;
-      background: #222;
-      color: white;
-    }
-
-    #map {
-      height: 85vh;
-      width: 100%;
-    }
-
-    /* Legend */
     .legend {
       background: white;
       padding: 10px;
@@ -46,17 +32,15 @@
 
 <body>
   <h2>🚦 Accident Blackspot Predictor</h2>
-
   <div id="map"></div>
 
-  <!-- Google Maps API -->
- 
-
+  <!-- Your JS FIRST -->
   <script src="script2.js"></script>
- <script
-    src="https://maps.googleapis.com/maps/api/js?key=AIzaSyC8WPh1mIUyNTrsuKkjCVyoAAp8eKeZRII&callback=initMap"
-    async
-    defer>
+
+  <!-- Google Maps LAST -->
+  <script
+    src="https://maps.googleapis.com/maps/api/js?key=YOUR_API_KEY&callback=initMap"
+    async defer>
   </script>
 </body>
 </html>
